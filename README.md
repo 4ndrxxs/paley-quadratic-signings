@@ -1,5 +1,7 @@
 # Quadratic signings of the Paley conference matrix
 
+This work is preserved in the [supporting research archive](https://github.com/4ndrxxs/formal-combinatorics/blob/main/archive/README.md#conference-and-near-hadamard-matrices). The related active repository addresses [near-Hadamard Problem 15](https://github.com/4ndrxxs/near-hadamard-problem-15).
+
 Does every nonsingular binary quadratic form give a Paley diagonal signing that reaches four fifths of the Ehlich–Wojtas bound when its two projective roots, if present, receive opposite signs?
 
 ## Theorem
